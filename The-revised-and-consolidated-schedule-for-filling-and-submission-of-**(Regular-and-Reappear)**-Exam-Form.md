@@ -1,25 +1,25 @@
 
-# GURU NANAK DEV ENGINEERING COLLEGE, LUDHIANA
+GURU NANAK DEV ENGINEERING COLLEGE, LUDHIANA
 
 ## An Autonomous College Under UGC Act - 1956 [2(f) and 12(B)]
 
 ### Affiliated to IKG Punjab Technical University
 
-**No.COE/137/_____ Dated________**
+No.COE/137/8290 Dated 29-06-2020
 
-
+```
                                Notice
-
+```
 
 Following is the revised
-and consolidated schedule for filling and submission of **(Regular and Reappear)** Examination forms of **UG and PG** courses of End Semester Examinations July-2020: -
+and consolidated schedule for filling and submission of (Regular and Reappear) Examination forms of UG and PG courses of End Semester Examinations July-2020:
 
 | Regular/Reappear | With Rs.1000/- fine | With Rs.2000/-fine |
 | --- | --- | --- |
-| Regular | Up to 30-06-2020 upto 2:00pm | ------- |
-| Regular | Up to 30-06-2020 upto 2:00pm | 03-07-2020 to 06-07-2020 up to  2:00pm |
+| Regular | Up to  2:00pm of 30-06-2020 | Form Filling Closes on 30-06-2020 |
+| Regular | Up to  2:00pm of 30-06-2020 | 03-07-2020 to  2:00pm of  06-07-2020 |
 
-This supersede all previous notice.
+This supersede all previous notices.
 
 **Controller of Examinations**
 
@@ -32,4 +32,3 @@ CC:-
 5.  College Notice Board
 6.  Supdt. Account
 7.  Chairman Automation Committee
- 
