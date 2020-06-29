@@ -7,9 +7,9 @@
 
 No.COE/137/8290 Dated 29-06-2020
 
-```
+
                                Notice
-```
+
 
 Following is the revised
 and consolidated schedule for filling and submission of (Regular and Reappear) Examination forms of UG and PG courses of End Semester Examinations July-2020:
