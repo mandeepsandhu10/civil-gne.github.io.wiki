@@ -17,7 +17,7 @@ and consolidated schedule for filling and submission of (Regular and Reappear) E
 | Regular/Reappear | With Rs. 1000/- fine | With Rs. 2000/- fine |
 | --- | --- | --- |
 | Regular | Up to  2:00 pm of 30-06-2020 | Form Filling Closes on 30-06-2020 |
-| Regular | Up to  2:00 pm of 30-06-2020 | 03-07-2020 to  2:00 pm of  06-07-2020 |
+| Reappear | Up to  2:00 pm of 30-06-2020 | 03-07-2020 to  2:00 pm of  06-07-2020 |
 
 This supersede all previous notices.
 
@@ -29,8 +29,7 @@ CC:-
 
 1.  Principal for information
 2.  Dean Academic
-3.  Coordinator IKGPTU Regional Centre
-4.  All HODs
-5.  College Notice Board
-6.  Supdt. Account
-7.  Chairman Automation Committee
+3.  All HODs
+4.  College Notice Board
+5.  Supdt. Account
+6.  Chairman Automation Committee
